@@ -1,0 +1,17 @@
+{
+  "name": "optimized-fullstack-app",
+  "version": "1.0.0",
+  "description": "Performance and security optimized full-stack application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/app.test.js",
+    "bench": "node scripts/benchmark.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

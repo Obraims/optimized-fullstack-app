@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optimized Full-Stack Hub</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Optimized Task &amp; Security Hub</h1>
+    <div class="badges">
+      <span class="badge" id="cacheBadge">Cache: —</span>
+      <span class="badge">CSP + CSRF + Rate Limit</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="itemForm" class="card form">
+      <input type="text" id="titleInput" placeholder="New item title..." required maxlength="120" />
+      <select id="categoryInput">
+        <option value="performance">Performance</option>
+        <option value="security">Security</option>
+        <option value="general">General</option>
+      </select>
+      <select id="priorityInput">
+        <option value="high">High</option>
+        <option value="medium" selected>Medium</option>
+        <option value="low">Low</option>
+      </select>
+      <button type="submit">Add Item</button>
+    </form>
+
+    <div class="toolbar">
+      <select id="filterCategory">
+        <option value="all">All Categories</option>
+        <option value="performance">Performance</option>
+        <option value="security">Security</option>
+        <option value="general">General</option>
+      </select>
+      <button type="button" id="loadAnalyticsBtn">Load Analytics (Lazy Chunk)</button>
+    </div>
+
+    <section id="itemsList" class="grid"></section>
+    <section id="analyticsPanel" class="card hidden"></section>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
